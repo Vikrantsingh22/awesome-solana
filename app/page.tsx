@@ -1,6 +1,6 @@
 "use client";
 import solanaProjects from "@/data/solana_projects.json";
-import { useState, useMemo } from "react";
+import { useState, useMemo, useEffect } from "react";
 import {
   Card,
   CardContent,
@@ -52,17 +52,26 @@ export default function AwesomeSolana() {
     return uniqueCategories.sort();
   }, []);
 
-  // Filter projects based on search term and selected category
   const filteredProjects = useMemo(() => {
-    return projectsData.filter((project) => {
+    const filtered = projectsData.filter((project) => {
       const matchesSearch =
         project.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
-        project.category.toLowerCase().includes(searchTerm.toLowerCase());
+        project.category.toLowerCase().includes(searchTerm.toLowerCase()) ||
+        project.team.name.toLowerCase().includes(searchTerm.toLowerCase());
+
       const matchesCategory =
         selectedCategory === "all" || project.category === selectedCategory;
-      return matchesSearch && matchesCategory;
+
+      const passes = matchesSearch && matchesCategory;
+
+      return passes;
     });
+
+    return filtered;
   }, [searchTerm, selectedCategory]);
+
+  // Add this effect to track when the component renders
+  useEffect(() => {}, [selectedCategory, searchTerm, filteredProjects.length]);
 
   return (
     <div className="min-h-screen bg-background p-4 md:p-8">
@@ -75,6 +84,8 @@ export default function AwesomeSolana() {
             the fastest blockchain
           </p>
         </div>
+
+        {/* Debug Info - Remove this in production */}
 
         {/* Filters */}
         <Card>
@@ -98,7 +109,9 @@ export default function AwesomeSolana() {
               <div className="sm:w-64">
                 <Select
                   value={selectedCategory}
-                  onValueChange={setSelectedCategory}
+                  onValueChange={(value) => {
+                    setSelectedCategory(value);
+                  }}
                 >
                   <SelectTrigger>
                     <SelectValue placeholder="Filter by category" />
@@ -153,7 +166,7 @@ export default function AwesomeSolana() {
                   ) : (
                     filteredProjects.map((project, index) => (
                       <TableRow
-                        key={project.name}
+                        key={`${project.name}-${index}`}
                         className="hover:bg-muted/50 transition-colors"
                       >
                         <TableCell className="font-medium">

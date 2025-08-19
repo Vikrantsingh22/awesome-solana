@@ -25,11 +25,11 @@ export const metadata: Metadata = {
     title: "AwesomeSolana | Curated Solana Open Source Projects",
     description:
       "A live directory of actively maintained Solana open-source projects. Perfect for builders, contributors, and explorers in the Solana ecosystem.",
-    url: "https://awesomesolana.dev",
+    url: "https://awesomesolana.vercel.app/",
     siteName: "AwesomeSolana",
     images: [
       {
-        url: "https://awesomesolana.dev/awesome-solana.png",
+        url: "https://awesomesolana.vercel.app/awesome-solana.png",
         width: 1200,
         height: 630,
         alt: "AwesomeSolana Project Directory",
