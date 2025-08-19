@@ -1,0 +1,942 @@
+[
+  {
+    "name": "Anchor",
+    "category": "♂ Good Starters",
+    "team": {
+      "name": "Coral",
+      "twitter": "https://twitter.com/xNFT_Backpack"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/coral-xyz/anchor"
+  },
+  {
+    "name": "Create-Solana-Dapp",
+    "category": "♂ Good Starters",
+    "team": {
+      "name": "Solana Developers",
+      "twitter": "https://twitter.com/solana_devs"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/solana-developers/create-solana-dapp"
+  },
+  {
+    "name": "Solana Project Template",
+    "category": "♂ Good Starters",
+    "team": {
+      "name": "Metaplex",
+      "twitter": "https://twitter.com/metaplex"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/metaplex-foundation/solana-project-template"
+  },
+  {
+    "name": "Solana Playground",
+    "category": "♂ Good Starters",
+    "team": {
+      "name": "Solana Playground",
+      "twitter": "https://github.com/solana-playground"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/solana-playground/solana-playground"
+  },
+  {
+    "name": "Zircon",
+    "category": "♂ Good Starters",
+    "team": {
+      "name": "Joey Meere",
+      "twitter": "https://github.com/joeymeere"
+    },
+    "activelyMaintained": false,
+    "githubUrl": "https://github.com/joeymeere/zircon"
+  },
+  {
+    "name": "SOLfees.fyi",
+    "category": "♂ Good Starters",
+    "team": {
+      "name": "Ronny Haase",
+      "twitter": "https://twitter.com/ronnyhaase"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/ronnyhaase/solfees.fyi"
+  },
+  {
+    "name": "Anchor",
+    "category": "Dev Tooling",
+    "team": {
+      "name": "Coral",
+      "twitter": "https://twitter.com/xNFT_Backpack"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/coral-xyz/anchor"
+  },
+  {
+    "name": "Create-Solana-Dapp",
+    "category": "Dev Tooling",
+    "team": {
+      "name": "Solana Developers",
+      "twitter": "https://twitter.com/solana_devs"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/solana-developers/create-solana-dapp"
+  },
+  {
+    "name": "Solana Project Template",
+    "category": "Dev Tooling",
+    "team": {
+      "name": "Metaplex",
+      "twitter": "https://twitter.com/metaplex"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/metaplex-foundation/solana-project-template"
+  },
+  {
+    "name": "Anza Wallet Adapter",
+    "category": "Dev Tooling",
+    "team": {
+      "name": "Anza",
+      "twitter": "https://x.com/anza_xyz"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/anza-xyz/wallet-adapter"
+  },
+  {
+    "name": "Solana Wallet Adapter",
+    "category": "Dev Tooling",
+    "team": {
+      "name": "Solana Labs",
+      "twitter": "https://twitter.com/solana"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/solana-labs/wallet-adapter"
+  },
+  {
+    "name": "Mollusk",
+    "category": "Dev Tooling",
+    "team": {
+      "name": "Joe Caufield",
+      "twitter": "https://github.com/buffalojoec"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/buffalojoec/mollusk"
+  },
+  {
+    "name": "LiteSVM",
+    "category": "Dev Tooling",
+    "team": {
+      "name": "Aursen",
+      "twitter": "https://github.com/Aursen"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/LiteSVM/litesvm"
+  },
+  {
+    "name": "Solana Mobile Starter",
+    "category": "Dev Tooling",
+    "team": {
+      "name": "Solend",
+      "twitter": "https://twitter.com/solendprotocol"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/solendprotocol/solana-mobile-starter-kit"
+  },
+  {
+    "name": "Shank",
+    "category": "Dev Tooling",
+    "team": {
+      "name": "Metaplex",
+      "twitter": "https://twitter.com/metaplex"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/metaplex-foundation/shank"
+  },
+  {
+    "name": "Solita",
+    "category": "Dev Tooling",
+    "team": {
+      "name": "Metaplex",
+      "twitter": "https://twitter.com/metaplex"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/metaplex-foundation/solita"
+  },
+  {
+    "name": "Umi",
+    "category": "Dev Tooling",
+    "team": {
+      "name": "Metaplex",
+      "twitter": "https://twitter.com/metaplex"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/metaplex-foundation/umi"
+  },
+  {
+    "name": "Kinobi",
+    "category": "Dev Tooling",
+    "team": {
+      "name": "Metaplex",
+      "twitter": "https://twitter.com/metaplex"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/metaplex-foundation/kinobi"
+  },
+  {
+    "name": "Solathon",
+    "category": "Dev Tooling",
+    "team": {
+      "name": "SuperteamDAO",
+      "twitter": "https://twitter.com/superteamdao"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/SuperteamDAO/solathon"
+  },
+  {
+    "name": "Explorer Kit",
+    "category": "Dev Tooling",
+    "team": {
+      "name": "SolanaFM",
+      "twitter": "https://twitter.com/solanafm"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/solana-fm/explorer-kit"
+  },
+  {
+    "name": "Dreamcast",
+    "category": "Dev Tooling",
+    "team": {
+      "name": "Joey Meere",
+      "twitter": "https://github.com/joeymeere"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/joeymeere/dreamcast"
+  },
+  {
+    "name": "Squads CLI",
+    "category": "Dev Tooling",
+    "team": {
+      "name": "Squads",
+      "twitter": "https://twitter.com/squadsprotocol"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/Squads-Protocol/squads-cli"
+  },
+  {
+    "name": "Distributor",
+    "category": "Dev Tooling",
+    "team": {
+      "name": "Jito Labs",
+      "twitter": "https://twitter.com/jito_sol"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/jito-foundation/distributor"
+  },
+  {
+    "name": "Metaboss",
+    "category": "Dev Tooling",
+    "team": {
+      "name": "Metafrost",
+      "twitter": "https://github.com/samuelvanderwaal/metaboss"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/samuelvanderwaal/metaboss"
+  },
+  {
+    "name": "Soda",
+    "category": "Dev Tooling",
+    "team": {
+      "name": "Web3 Builders Alliance",
+      "twitter": "https://twitter.com/comebuidlwithus"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/Web3-Builders-Alliance/soda"
+  },
+  {
+    "name": "Sol4k",
+    "category": "Dev Tooling",
+    "team": {
+      "name": "Sasha Shpota",
+      "twitter": "https://twitter.com/sashashpota"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/sol4k/sol4k"
+  },
+  {
+    "name": "Arsnal",
+    "category": "Dev Tooling",
+    "team": {
+      "name": "Anish De",
+      "twitter": "https://twitter.com/anishde10"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/AnishDe12020/arsnal"
+  },
+  {
+    "name": "Solnet",
+    "category": "Dev Tooling",
+    "team": {
+      "name": "Block Mountain",
+      "twitter": "https://twitter.com/blockmountainio"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/bmresearch/Solnet"
+  },
+  {
+    "name": "Builderz dApp Scaffold",
+    "category": "Dev Tooling",
+    "team": {
+      "name": "Builderz",
+      "twitter": "https://twitter.com/builderz__"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/builderz-labs/builderz-solana-dapp-scaffold"
+  },
+  {
+    "name": "Builderz xNFT Scaffold",
+    "category": "Dev Tooling",
+    "team": {
+      "name": "Builderz",
+      "twitter": "https://twitter.com/builderz__"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/builderz-labs/builderz-xNFT-scaffold-next"
+  },
+  {
+    "name": "PubKey Stack",
+    "category": "Dev Tooling",
+    "team": {
+      "name": "Beeman",
+      "twitter": "https://twitter.com/beeman_nl"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/pubkeyapp/pubkey-stack"
+  },
+  {
+    "name": "Lighthouse",
+    "category": "Dev Tooling",
+    "team": {
+      "name": "Jac0xb",
+      "twitter": "https://twitter.com/jacobdotsol"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/Jac0xb/lighthouse"
+  },
+  {
+    "name": "Skeet",
+    "category": "Dev Tooling",
+    "team": {
+      "name": "Skeet Dev",
+      "twitter": "https://twitter.com/SkeetDev"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/elsoul/skeet-cli"
+  },
+  {
+    "name": "Turnkey Client",
+    "category": "Dev Tooling",
+    "team": {
+      "name": "Eliascm17",
+      "twitter": "https://github.com/Eliascm17"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/Eliascm17/turnkey"
+  },
+  {
+    "name": "Solana Wallet Names",
+    "category": "Dev Tooling",
+    "team": {
+      "name": "Portal Payments",
+      "twitter": "https://twitter.com/portalpayments"
+    },
+    "activelyMaintained": false,
+    "githubUrl": "https://github.com/portalpayments/solana-wallet-names"
+  },
+  {
+    "name": "AnchorPy",
+    "category": "Dev Tooling",
+    "team": {
+      "name": "Kevin Heavey",
+      "twitter": "https://github.com/kevinheavey"
+    },
+    "activelyMaintained": false,
+    "githubUrl": "https://github.com/kevinheavey/anchorpy"
+  },
+  {
+    "name": "Nautilus",
+    "category": "Dev Tooling",
+    "team": {
+      "name": "Nautilus Project",
+      "twitter": "https://github.com/nautilus-project"
+    },
+    "activelyMaintained": false,
+    "githubUrl": "https://github.com/nautilus-project/nautilus"
+  },
+  {
+    "name": "Splogger",
+    "category": "Dev Tooling",
+    "team": {
+      "name": "Nautilus Project",
+      "twitter": "https://github.com/nautilus-project"
+    },
+    "activelyMaintained": false,
+    "githubUrl": "https://github.com/nautilus-project/splogger"
+  },
+  {
+    "name": "Waverider",
+    "category": "Dev Tooling",
+    "team": {
+      "name": "Nautilus Project",
+      "twitter": "https://github.com/nautilus-project"
+    },
+    "activelyMaintained": false,
+    "githubUrl": "https://github.com/nautilus-project/waverider"
+  },
+  {
+    "name": "Openbook v2",
+    "category": "DeFi",
+    "team": {
+      "name": "Openbook",
+      "twitter": "https://twitter.com/openbookdex"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/openbook-dex/openbook-v2"
+  },
+  {
+    "name": "Phoenix v1",
+    "category": "DeFi",
+    "team": {
+      "name": "Ellipsis Labs",
+      "twitter": "https://twitter.com/ellipsis_labs"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/Ellipsis-Labs/phoenix-v1"
+  },
+  {
+    "name": "Solend Programs",
+    "category": "DeFi",
+    "team": {
+      "name": "Solend",
+      "twitter": "https://twitter.com/solendprotocol"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/solendprotocol/solana-program-library"
+  },
+  {
+    "name": "Mango v4",
+    "category": "DeFi",
+    "team": {
+      "name": "Mango Markets",
+      "twitter": "https://twitter.com/mangomarkets"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/blockworks-foundation/mango-v4"
+  },
+  {
+    "name": "Mango v4 UI",
+    "category": "DeFi",
+    "team": {
+      "name": "Mango Markets",
+      "twitter": "https://twitter.com/mangomarkets"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/blockworks-foundation/mango-v4-ui"
+  },
+  {
+    "name": "Mango Feeds",
+    "category": "DeFi",
+    "team": {
+      "name": "Mango Markets",
+      "twitter": "https://twitter.com/mangomarkets"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/blockworks-foundation/mango-feeds"
+  },
+  {
+    "name": "Drift v2",
+    "category": "DeFi",
+    "team": {
+      "name": "Drift Protocol",
+      "twitter": "https://x.com/DriftProtocol"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/drift-labs/protocol-v2"
+  },
+  {
+    "name": "Drift Keeper Bots",
+    "category": "DeFi",
+    "team": {
+      "name": "Drift Protocol",
+      "twitter": "https://x.com/DriftProtocol"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/drift-labs/keeper-bots-v2"
+  },
+  {
+    "name": "Kamino Lend",
+    "category": "DeFi",
+    "team": {
+      "name": "Hubble Protocol",
+      "twitter": "https://twitter.com/Kamino_Finance"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/Kamino-Finance/klend"
+  },
+  {
+    "name": "MarginFi v2",
+    "category": "DeFi",
+    "team": {
+      "name": "MrgnLabs",
+      "twitter": "https://twitter.com/marginfi"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/mrgnlabs/marginfi-v2"
+  },
+  {
+    "name": "Mrgn TS",
+    "category": "DeFi",
+    "team": {
+      "name": "MrgnLabs",
+      "twitter": "https://twitter.com/marginfi"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/mrgnlabs/mrgn-ts"
+  },
+  {
+    "name": "Raydium UI",
+    "category": "DeFi",
+    "team": {
+      "name": "Raydium",
+      "twitter": "https://twitter.com/raydiumprotocol"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/raydium-io/raydium-frontend"
+  },
+  {
+    "name": "Whirlpools CLMM",
+    "category": "DeFi",
+    "team": {
+      "name": "Orca_so",
+      "twitter": "https://twitter.com/orca_so"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/orca-so/whirlpools"
+  },
+  {
+    "name": "Raydium CLMM",
+    "category": "DeFi",
+    "team": {
+      "name": "Raydium",
+      "twitter": "https://twitter.com/RaydiumProtocol"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/raydium-io/raydium-clmm"
+  },
+  {
+    "name": "Saber",
+    "category": "DeFi",
+    "team": {
+      "name": "Saber DAO",
+      "twitter": "https://twitter.com/The_Saber_DAO"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/saber-hq/stable-swap"
+  },
+  {
+    "name": "Step Reward Pool",
+    "category": "DeFi",
+    "team": {
+      "name": "Step Finance",
+      "twitter": "https://twitter.com/StepFinance_"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/step-finance/step-staking"
+  },
+  {
+    "name": "Step Staking",
+    "category": "DeFi",
+    "team": {
+      "name": "Step Finance",
+      "twitter": "https://twitter.com/StepFinance_"
+    },
+    "activelyMaintained": false,
+    "githubUrl": "https://github.com/step-finance/reward-pool"
+  },
+  {
+    "name": "Backpack",
+    "category": "Infrastructure",
+    "team": {
+      "name": "Coral",
+      "twitter": "https://twitter.com/xNFT_Backpack"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/coral-xyz/backpack"
+  },
+  {
+    "name": "TinyDancer",
+    "category": "Infrastructure",
+    "team": {
+      "name": "TinyDancer",
+      "twitter": "https://twitter.com/tinydancerio"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/tinydancer-io/tinydancer"
+  },
+  {
+    "name": "Light Protocol",
+    "category": "Infrastructure",
+    "team": {
+      "name": "Light Protocol",
+      "twitter": "https://twitter.com/lightprotocol"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/Lightprotocol/light-protocol"
+  },
+  {
+    "name": "Squads MPL",
+    "category": "Infrastructure",
+    "team": {
+      "name": "Squads",
+      "twitter": "https://twitter.com/squadsprotocol"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/Squads-Protocol/squads-mpl"
+  },
+  {
+    "name": "Blockbuster",
+    "category": "Infrastructure",
+    "team": {
+      "name": "Metaplex",
+      "twitter": "https://twitter.com/metaplex"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/metaplex-foundation/blockbuster"
+  },
+  {
+    "name": "Lite RPC",
+    "category": "Infrastructure",
+    "team": {
+      "name": "Blockworks",
+      "twitter": "https://twitter.com/blockworks_"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/blockworks-foundation/lite-rpc"
+  },
+  {
+    "name": "Elusiv",
+    "category": "Infrastructure",
+    "team": {
+      "name": "Elusiv",
+      "twitter": "https://twitter.com/elusivprivacy"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/elusiv-privacy/elusiv"
+  },
+  {
+    "name": "Jito Relayer",
+    "category": "Infrastructure",
+    "team": {
+      "name": "Jito Labs",
+      "twitter": "https://twitter.com/jito_sol"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/jito-foundation/jito-relayer"
+  },
+  {
+    "name": "Spiral Safe",
+    "category": "Infrastructure",
+    "team": {
+      "name": "Spiral Safe",
+      "twitter": "https://twitter.com/spiralsafe"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/Spiral-Safe"
+  },
+  {
+    "name": "Space Wrapper",
+    "category": "Infrastructure",
+    "team": {
+      "name": "Space Operator",
+      "twitter": "https://twitter.com/_space_operator"
+    },
+    "activelyMaintained": false,
+    "githubUrl": "https://github.com/space-operator/space-wrapper"
+  },
+  {
+    "name": "Stockpile Grants Stack",
+    "category": "Payments",
+    "team": {
+      "name": "Joey Meere",
+      "twitter": "https://twitter.com/joeymeere"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/StockpileLabs/stockpile-lite"
+  },
+  {
+    "name": "Trusts Protocol",
+    "category": "Payments",
+    "team": {
+      "name": "Joey Meere",
+      "twitter": "https://twitter.com/joeymeere"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/joeymeere/trusts"
+  },
+  {
+    "name": "Code Program Library",
+    "category": "Payments",
+    "team": {
+      "name": "GetCode",
+      "twitter": "https://twitter.com/getcode"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/code-payments/code-program-library"
+  },
+  {
+    "name": "Code Android App",
+    "category": "Payments",
+    "team": {
+      "name": "GetCode",
+      "twitter": "https://twitter.com/getcode"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/code-payments/code-android-app"
+  },
+  {
+    "name": "Stockpile v2",
+    "category": "Payments",
+    "team": {
+      "name": "Joey Meere",
+      "twitter": "https://twitter.com/joeymeere"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/StockpileLabs/stockpile-v2"
+  },
+  {
+    "name": "Jito Solana",
+    "category": "Client & Validator Tooling",
+    "team": {
+      "name": "Jito Labs",
+      "twitter": "https://twitter.com/jito_sol"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/jito-foundation/jito-solana"
+  },
+  {
+    "name": "Jito Stakenet",
+    "category": "Client & Validator Tooling",
+    "team": {
+      "name": "Jito Labs",
+      "twitter": "https://twitter.com/jito_sol"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/jito-foundation/stakenet"
+  },
+  {
+    "name": "Yellowstone gRPC",
+    "category": "Client & Validator Tooling",
+    "team": {
+      "name": "Triton One",
+      "twitter": "https://triton.one"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/rpcpool"
+  },
+  {
+    "name": "solv",
+    "category": "Client & Validator Tooling",
+    "team": {
+      "name": "Epics DAO",
+      "twitter": "https://twitter.com/EpicsDAO2"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/EpicsDAO/solv"
+  },
+  {
+    "name": "Umi",
+    "category": "Token & NFT Tooling",
+    "team": {
+      "name": "Metaplex",
+      "twitter": "https://twitter.com/metaplex"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/metaplex-foundation/umi"
+  },
+  {
+    "name": "Bubblegum",
+    "category": "Token & NFT Tooling",
+    "team": {
+      "name": "Metaplex",
+      "twitter": "https://twitter.com/metaplex"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/metaplex-foundation/mpl-bubblegum"
+  },
+  {
+    "name": "Inscription",
+    "category": "Token & NFT Tooling",
+    "team": {
+      "name": "Metaplex",
+      "twitter": "https://twitter.com/metaplex"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/metaplex-foundation/mpl-inscription"
+  },
+  {
+    "name": "BYO Mint",
+    "category": "Token & NFT Tooling",
+    "team": {
+      "name": "0xLarry",
+      "twitter": "https://twitter.com/0xLarry8"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/0xlarry/byo_mint"
+  },
+  {
+    "name": "McBurnJS",
+    "category": "Token & NFT Tooling",
+    "team": {
+      "name": "McDegensDAO",
+      "twitter": "https://twitter.com/McDegensDAO"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/McDegens-DAO/mcburn-js/"
+  },
+  {
+    "name": "cNFT Spam Filter",
+    "category": "Token & NFT Tooling",
+    "team": {
+      "name": "Solarnius",
+      "twitter": "https://twitter.com/solarnius"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/filtoor/cnft-spam-filter"
+  },
+  {
+    "name": "Underdog SDK",
+    "category": "Token & NFT Tooling",
+    "team": {
+      "name": "Underdog",
+      "twitter": "https://twitter.com/backanunderdog"
+    },
+    "activelyMaintained": false,
+    "githubUrl": "https://github.com/UnderdogProtocol/js"
+  },
+  {
+    "name": "Solana Playground",
+    "category": "Education",
+    "team": {
+      "name": "Solana Playground",
+      "twitter": "https://github.com/solana-playground"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/solana-playground/solana-playground"
+  },
+  {
+    "name": "Zircon",
+    "category": "Education",
+    "team": {
+      "name": "Joey Meere",
+      "twitter": "https://github.com/joeymeere"
+    },
+    "activelyMaintained": false,
+    "githubUrl": "https://github.com/joeymeere/zircon"
+  },
+  {
+    "name": "Pyre",
+    "category": "Education",
+    "team": {
+      "name": "Helius",
+      "twitter": "https://twitter.com/heliuslabs"
+    },
+    "activelyMaintained": false,
+    "githubUrl": "https://github.com/helius-labs/pyre"
+  },
+  {
+    "name": "SolWebKit",
+    "category": "Education",
+    "team": {
+      "name": "Metasal",
+      "twitter": "https://twitter.com/metasal_"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/metasal1/solana-web3-v2-demo"
+  },
+  {
+    "name": "Xray",
+    "category": "Data",
+    "team": {
+      "name": "Helius",
+      "twitter": "https://twitter.com/heliuslabs"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/helius-labs/xray"
+  },
+  {
+    "name": "Explorer Kit",
+    "category": "Data",
+    "team": {
+      "name": "SolanaFM",
+      "twitter": "https://twitter.com/solanafm"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/solana-fm/explorer-kit"
+  },
+  {
+    "name": "SOL CLI Explorer",
+    "category": "Data",
+    "team": {
+      "name": "cavemanloverboy",
+      "twitter": "https://github.com/cavemanloverboy"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/cavemanloverboy/sol"
+  },
+  {
+    "name": "Ore v1",
+    "category": "Miscellaneous",
+    "team": {
+      "name": "Ore Team",
+      "twitter": "https://x.com/OREsupply"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/regolith-labs/ore"
+  },
+  {
+    "name": "PubKey Link",
+    "category": "Miscellaneous",
+    "team": {
+      "name": "Beeman",
+      "twitter": "https://twitter.com/beeman_nl"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/pubkeyapp/pubkey-link"
+  },
+  {
+    "name": "Jinbag",
+    "category": "Miscellaneous",
+    "team": {
+      "name": "shockz09",
+      "twitter": "https://github.com/shockz09"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/shockz09/Jinbag"
+  },
+  {
+    "name": "marketplace contracts",
+    "category": "Miscellaneous",
+    "team": {
+      "name": "SoundworkSounds",
+      "twitter": "https://x.com/SoundworkSounds/"
+    },
+    "activelyMaintained": true,
+    "githubUrl": "https://github.com/SoundWorkLabs/marketplace-contracts"
+  },
+  {
+    "name": "Solana Auth",
+    "category": "Miscellaneous",
+    "team": {
+      "name": "Crossmint",
+      "twitter": "https://twitter.com/crossmint"
+    },
+    "activelyMaintained": false,
+    "githubUrl": "https://github.com/Crossmint/solana-auth"
+  }
+]
